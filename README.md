@@ -54,14 +54,15 @@ frontend/src/
 │   └── ui/               # PageHeader, StatCard, Feedback
 ├── features/
 │   ├── auth/             # useAuth hook, AuthSessionSync, guards, AuthForm
+│   ├── landing/          # SaaS landing page sections and components
 │   ├── todos/            # TodoList
 │   └── accounts/         # AccountsTable
-├── pages/                # Login, Register, Dashboard, Todos, Accounts, NotFound
-├── styles/               # design tokens + app styles
+├── pages/                # Landing, Login, Register, Dashboard, Todos, Accounts, NotFound
+├── styles/               # design tokens, app styles, landing styles
 └── test/                 # Vitest + Testing Library + MSW
 ```
 
-Routes: `/login`, `/register`, `/` (Dashboard), `/todos`, `/accounts` (superuser only).
+Routes: `/` (public landing page), `/login`, `/register`, `/app` (Dashboard), `/app/todos`, `/app/accounts` (superuser only).
 
 ### Learning map
 
