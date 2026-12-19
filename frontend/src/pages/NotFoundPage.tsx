@@ -3,7 +3,8 @@ import { useAuth } from "../features/auth/useAuth";
 
 export default function NotFoundPage() {
   const { status } = useAuth();
-  const homePath = status === "authenticated" ? "/" : "/login";
+  const isAuthenticated = status === "authenticated";
+  const homePath = isAuthenticated ? "/app" : "/";
 
   return (
     <main className="centered-page">
@@ -12,7 +13,7 @@ export default function NotFoundPage() {
         <h1>Page not found</h1>
         <p className="hint">The page you're looking for doesn't exist or has moved.</p>
         <Link className="btn btn-primary" to={homePath}>
-          {status === "authenticated" ? "Back to dashboard" : "Go to login"}
+          {isAuthenticated ? "Back to dashboard" : "Back to home"}
         </Link>
       </div>
     </main>

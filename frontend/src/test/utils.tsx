@@ -23,7 +23,7 @@ export const superuser = {
 };
 
 /** Render the whole app with a fresh QueryClient, router, and no retries (fast tests). */
-export function renderApp(initialEntries: string[] = ["/"]) {
+export function renderApp(initialEntries: string[] = ["/app"]) {
   // Mimic a fresh app load hydrating the Zustand store from localStorage.
   useAuthStore.setState({ token: getToken(), sessionExpired: false });
 

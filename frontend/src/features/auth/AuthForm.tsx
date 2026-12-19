@@ -20,7 +20,7 @@ export default function AuthForm({ mode }: AuthFormProps) {
 
   const redirectAfterLogin = () => {
     const state = location.state as LocationState;
-    navigate(state?.from ?? "/", { replace: true });
+    navigate(state?.from ?? "/app", { replace: true });
   };
 
   const loginMutation = useLogin();

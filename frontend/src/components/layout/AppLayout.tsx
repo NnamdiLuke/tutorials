@@ -22,14 +22,14 @@ export default function AppLayout() {
         </div>
 
         <nav className="nav" aria-label="Main navigation">
-          <NavLink to="/" end className={navLinkClass}>
+          <NavLink to="/app" end className={navLinkClass}>
             Dashboard
           </NavLink>
-          <NavLink to="/todos" className={navLinkClass}>
+          <NavLink to="/app/todos" className={navLinkClass}>
             Todos
           </NavLink>
           {user.role === "superuser" && (
-            <NavLink to="/accounts" className={navLinkClass}>
+            <NavLink to="/app/accounts" className={navLinkClass}>
               Accounts
             </NavLink>
           )}
