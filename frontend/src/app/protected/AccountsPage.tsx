@@ -1,5 +1,5 @@
-import PageHeader from "../components/ui/PageHeader";
-import AccountsTable from "../features/accounts/AccountsTable";
+import PageHeader from "../../components/ui/PageHeader";
+import AccountsTable from "../../features/accounts/AccountsTable";
 
 export default function AccountsPage() {
   return (

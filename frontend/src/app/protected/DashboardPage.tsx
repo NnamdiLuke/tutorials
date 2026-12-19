@@ -1,7 +1,7 @@
-import PageHeader from "../components/ui/PageHeader";
-import StatCard from "../components/ui/StatCard";
-import TodoList from "../features/todos/TodoList";
-import { useTodos } from "../queries/todo.queries";
+import PageHeader from "../../components/ui/PageHeader";
+import StatCard from "../../components/ui/StatCard";
+import TodoList from "../../features/todos/TodoList";
+import { useTodos } from "../../queries/todo.queries";
 
 export default function DashboardPage() {
   const todosQuery = useTodos();

@@ -3,13 +3,13 @@ import AppLayout from "../components/layout/AppLayout";
 import { GuestRoute } from "../features/auth/GuestRoute";
 import { ProtectedRoute } from "../features/auth/ProtectedRoute";
 import { RequireRole } from "../features/auth/RequireRole";
-import AccountsPage from "../pages/AccountsPage";
-import DashboardPage from "../pages/DashboardPage";
-import LandingPage from "../pages/LandingPage";
-import LoginPage from "../pages/LoginPage";
-import NotFoundPage from "../pages/NotFoundPage";
-import RegisterPage from "../pages/RegisterPage";
-import TodosPage from "../pages/TodosPage";
+import AccountsPage from "../app/protected/AccountsPage";
+import DashboardPage from "../app/protected/DashboardPage";
+import LandingPage from "../app/public/LandingPage";
+import LoginPage from "../app/public/LoginPage";
+import NotFoundPage from "../app/public/NotFoundPage";
+import RegisterPage from "../app/public/RegisterPage";
+import TodosPage from "../app/protected/TodosPage";
 
 export function AppRoutes() {
   return (

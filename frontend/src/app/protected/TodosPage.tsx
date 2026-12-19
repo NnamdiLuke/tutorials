@@ -1,5 +1,5 @@
-import PageHeader from "../components/ui/PageHeader";
-import TodoList from "../features/todos/TodoList";
+import PageHeader from "../../components/ui/PageHeader";
+import TodoList from "../../features/todos/TodoList";
 
 export default function TodosPage() {
   return (
